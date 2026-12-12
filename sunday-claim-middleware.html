@@ -66,7 +66,7 @@
         </section>
 
         <section class="col-main col-9of12">
-          <p>Claim Middleware is a claims management platform that streamlines the entire claim lifecycle for the Sunday claims team. This project aimed to resolve the inefficiencies of the existing manual insurance claim process. That process involved using multiple spreadsheets and documents to assess incoming claims, track their processing status, and delegate claim assignments. These inefficiencies resulted in longer claim processing times and lower claim processing rates for the team.</p>
+          <p>Claim Middleware is a claims management platform designed to streamline the claim lifecycle for Sunday's claims team. Before its introduction, the team relied on multiple spreadsheets and documents to assess incoming claims, track their status, and delegate assignments. This fragmented process led to longer processing times and limited operational efficiency.</p>
         </section>
 
         <picture>
@@ -95,7 +95,7 @@
       <div class="container-centered-process">
         <section class="grid-process">
           <h3>Problem statement</h3>
-          <p>Sunday's claims team assessed incoming claims, tracked their status, and assigned work across spreadsheets and separate documents. Limited visibility made it difficult to monitor claim progress and identify bottlenecks, while manual data entry and document transfers increased the risk of errors. Together, these challenges slowed down claim processing, negatively impacting operational efficiency and customer satisfaction.</p>
+          <p>Sunday's claims team assessed incoming claims, tracked their status, and assigned work across spreadsheets and separate documents. Limited visibility made it difficult to monitor claim progress and identify bottlenecks, while manual data entry and document transfers increased the risk of errors. Together, these challenges slowed down claim processing, reducing operational efficiency and potentially affecting customer satisfaction.</p>
 
           <h3 class="heading-border">Platform users</h3>
           <p>We identified 3 distinct user roles: Claim Admins, Claim Assessors, and Claim Manager. Each role has its own duties and different levels of access to features on the platform.</p>
@@ -119,56 +119,53 @@
           <span class="caption">Claim Middleware new user interface overview</span>
 
           <h3 class="heading-border">A list the team works in</h3>
-          <p>After conducting competitive analysis and mapping out the overall user journey, I wireframed the claim list and claim details with the existing design systems and UI components, so the new screens would stay consistent with the brand and be easier to update.</p>
+          <p>After conducting competitive analysis and mapping out the overall user journey, I designed the claim list and details experience around how the team manages incoming claims. I used the existing design system and UI components to maintain consistency and make the new screens easier to maintain.</p>
+
           <div class="col-6of12 wo-padding-left">
             <h4 class="heading-text">Kept</h4>
-            <p>A claim list with sort and filter on each column, for both optical and non-optical claims. Claim type 1 is processed by Sunday’s claims team on this list. Claim type 2 is passed to AdMedika, a third-party administrator and digital healthcare provider in Indonesia.</p>
+            <p>A centralized claim list with sorting and filtering across columns for both optical and non-optical claims. This gives the team a consistent place to locate and manage claims, while keeping Type 1 claims within Sunday's internal workflow.</p>
           </div>
           <div class="col-6of12 wo-padding">
             <h4 class="heading-text">Dropped</h4>
-            <p>AdMedika’s screens as the place the Sunday team processes a type 1 claim.</p>
+            <p>Using AdMedika's screens to process Type 1 claims. Instead, the Sunday team handles these claims directly in Claim Middleware, while Type 2 claims continue to be passed to AdMedika.</p>
           </div>
+
           <img alt="Claim middleware claim list page" src="img/sunday/cm-claim-list.jpg">
           <span class="caption">Claim list page, from where the claims team can view the list of submitted claims, add new claims, and adjust claim settings</span>
 
           <h3 class="heading-border">Three jobs, not a suite</h3>
-          <p>My task was to design the end-to-end claim processing workflows from pre-assessment, assessment, to assessment results from scratch. I also facilitated the team's understanding of these complex workflows by creating detailed, annotated flowcharts to map out the user journey.</p>
+          <p>I defined the end-to-end claims architecture, mapping how claims move through pre-assessment, assessment, and assessment outcomes. To distribute ownership across the design team, I led the core assessment experience and overall UI direction, while the second Product Designer independently owned the claim delegation flow.</p>
+
           <div class="scrollable-image-outer">
             <div class="scrollable-image-inner">
               <img alt="Claim middleware flowchart" src="img/sunday/cm-flowchart.jpg">
             </div>
           </div>
-          <div class="col-6of12 wo-padding-left">
-            <h4 class="heading-text">Kept</h4>
-            <p>Admin pre-assesses. Assessor assesses after that. Manager assigns clients and sets leave access.</p>
-          </div>
-          <div class="col-6of12 wo-padding">
-            <h4 class="heading-text">Dropped</h4>
-            <p>Guidewire’s analytics layer and one role finishing the whole claim.</p>
-          </div>
+
+          <h4 class="heading-text">Turning pilot feedback into priorities</h4>
+          <p>Claim delegation emerged as one of the most requested features during the pilot phase. While the second designer led its design, I ensured the workflow aligned with the broader claims process.</p>
+
           <img alt="Claim middleware claim delegation page" src="img/sunday/cm-claim-delegation.jpg">
           <span class="caption">Claim delegation, which was one of the most requested features during the pilot phase</span>
 
           <h3 class="heading-border">The assessor decides on one screen</h3>
-          <div class="col-6of12 wo-padding-left">
-            <h4 class="heading-text">Kept</h4>
-            <p>After pre-assessment, the assessor works on one page. They mark each document as matching or not, see the benefit lines and the limit, and enter the approved amount and the rejected amount. They then choose reject (Tolak klaim), pending (Pending klaim), or approve (Setujui klaim). The pre-assessment note stays on the page.</p>
-          </div>
-          <div class="col-6of12 wo-padding">
-            <h4 class="heading-text">Dropped</h4>
-            <p>A recommended amount and finishing the assessment inside AdMedika. The assessor types both amounts. Type 2 claims are still handed to AdMedika. The decision is made on this screen.</p>
-          </div>
+          <p>We considered introducing a system-recommended claim amount to help assessors make decisions faster. However, some cases still required manual re-checking, and the business rules weren't mature enough to reliably support those scenarios. Assessors were also concerned that system-generated recommendations might not be as accurate as their own assessments.</p>
+
+          <p>To preserve assessors' control over their decisions, we decided to retain manual input for both approved and rejected amounts rather than rely on system recommendations.</p>
+
+          <p>This workflow applies specifically to Type 1 claims, which are processed internally by Sunday's claims team. Type 2 claims continue to be handled by AdMedika.</p>
+
           <img alt="Claim middleware claim assessment page" src="img/sunday/cm-claim-assessment.jpg">
           <span class="caption">Claim assessment page, which allows Claim Assessors to review claim information, assess claim amount, and decide claim status</span>
 
           <h3 class="heading-border">One front door for messy claims</h3>
           <div class="col-6of12 wo-padding-left">
             <h4 class="heading-text">Kept</h4>
-            <p>Manual create for email and WhatsApp. A short status email to the team and the client.</p>
+            <p>Manual claim creation to accommodate claims submitted through existing channels, including email and WhatsApp. We also retained short status emails to keep the team and clients informed about claim progress.</p>
           </div>
           <div class="col-6of12 wo-padding">
             <h4 class="heading-text">Dropped</h4>
-            <p>Jolly, Sunday's employee benefit app, as the only way in and treating the status email as a feature of its own.</p>
+            <p>Making Jolly, Sunday's employee benefit app, the only entry point for claims. Instead, Claim Middleware supports manual claim creation to accommodate claims received through different channels. We also kept status emails as supporting communication rather than as a standalone feature.</p>
           </div>
         </section>
       </div>
@@ -183,15 +180,15 @@
         <section class="grid-process">
           <h4>Impact</h4>
           <ul>
-            <li>+150% increase in average claim processing rates from 350 claims to 875 claims per day</li>
-            <li>-70% decrease in average claim processing time from 10 minutes to 3 minutes per claim</li>
-            <li>MVP version has been successfully released and used by the claims team since early January 2025</li>
+            <li>Increased average daily claim processing throughput by 150% from 350 to 875 claims</li>
+            <li>Reduced average claim processing time by 70% from 10 to 3 minutes per claim</li>
+            <li>Released the MVP in early January 2025 which has been used by the claims team since launch</li>
           </ul>
 
           <h4>Learning</h4>
           <ul>
-            <li>Regularly reviewing and receiving feedback from stakeholders throughout the product development process was essential for understanding their needs and pain points while ensuring alignment between teams.</li>
-            <li>Although most meetings were conducted online due to differences in office locations, occasional in-person meetings provided valuable opportunities to gain deeper insights into their product feedback and observe non-verbal cues.</li>
+            <li>Designing operational tools requires understanding not just the ideal workflow but also the exceptions and manual decisions that happen in practice. Automation can improve efficiency but it needs to account for business-rule maturity and the team's confidence in its recommendations before replacing human judgment.</li>
+            <li>Although most meetings took place online because the team was distributed across different offices, occasional in-person discussions helped me better understand stakeholder feedback and pick up on non-verbal cues.</li>
           </ul>
         </section>
       </div>
