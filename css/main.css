@@ -768,6 +768,14 @@ span.caption {
   color: #999;
 }
 
+span.caption-left {
+  font-family: 'Poppins Regular', sans-serif;
+  font-size: 0.94em;
+  margin-top: -0.5em;
+  display: block;
+  color: #999;
+}
+
 /*back button link*/
 a.back-to-previous {
   display: inline-block;
