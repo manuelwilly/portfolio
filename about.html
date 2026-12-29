@@ -3,13 +3,11 @@
 
   <head>
     <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-123927676-1"></script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-LRFK3MKXE2"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
-      gtag('config', 'UA-123927676-1');
     </script>
     
     <meta charset="utf-8">
@@ -29,12 +27,12 @@
   <body>
     <header id="hero-banner">
       <nav>
-        <a class="menu-icon">Menu</a>
+        <button type="button" class="menu-icon" aria-expanded="false" aria-controls="primary-menu">Menu</button>
         <a class="logo-link" href="/"><img class="logo" src="img/logo.png" alt="Willy Manuel logo"></a>
-        <ul class="menu">
+        <ul id="primary-menu" class="menu">
           <li class="home-link"><a href="/">Home</a></li>
           <li><a href="/#portfolio">Portfolio</a></li>
-          <li><a href="about" style="margin-bottom:8.5em;">About</a></li>
+          <li><a class="menu-spacer" href="about">About</a></li>
         </ul>
       </nav>
 
@@ -65,9 +63,24 @@
 
         <div class="about-text">
           <h2>My design philosophy</h2>
-          <img src="img/philosophy-1.png" alt="Philosophy 1">
-          <img src="img/philosophy-2.png" alt="Philosophy 2">
-          <img src="img/philosophy-3.png" alt="Philosophy 3">
+
+          <div class="philosophy-item">
+            <img src="img/icon-bigger-picture.svg" alt="">
+            <h3>See the bigger picture</h3>
+            <p>I believe in a holistic approach to design by considering the broader context. I actively seek to understand and align my designs with the business goals and user needs.</p>
+          </div>
+
+          <div class="philosophy-item">
+            <img src="img/icon-questions.svg" alt="">
+            <h3>More questions, less assumptions</h3>
+            <p>I am constantly asking questions at every stage of design process. I avoid assumptions as much as possible and I am constantly talking to users, stakeholders, and team members.</p>
+          </div>
+
+          <div class="philosophy-item">
+            <img src="img/icon-iterate.svg" alt="">
+            <h3>Never stop iterating</h3>
+            <p>I believe that iteration brings powerful results in design and I try to iterate as much as possible by validating design decisions at different stages of the design process.</p>
+          </div>
         </div>
       </div>
     </section>

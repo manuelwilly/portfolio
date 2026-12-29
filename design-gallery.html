@@ -3,13 +3,11 @@
 
   <head>
     <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-123927676-1"></script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-LRFK3MKXE2"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
-      gtag('config', 'UA-123927676-1');
     </script>
 
     <meta charset="utf-8">
@@ -23,17 +21,15 @@
     <link href="css/main.css" rel="stylesheet">
     <link href="css/grid.css" rel="stylesheet">
     <link href="css/fonts.css" rel="stylesheet">
-    <link href="css/sliders.css" rel="stylesheet">
-    <link href="css/responsiveslides.css" rel="stylesheet">
     <link href="css/normalize.css" rel="stylesheet">
   </head>
 
   <body>
     <header id="hero-banner">
       <nav>
-        <a class="menu-icon">Menu</a>
+        <button type="button" class="menu-icon" aria-expanded="false" aria-controls="primary-menu">Menu</button>
         <a class="logo-link" href="/"><img class="logo" src="img/logo.png" alt="Willy Manuel logo"></a>
-        <ul class="menu">
+        <ul id="primary-menu" class="menu">
           <li class="home-link"><a href="/">Home</a></li>
           <li><a href="/#portfolio">Portfolio</a></li>
           <li><a href="about">About</a></li>
@@ -58,7 +54,7 @@
 
     <!-- PROCESS SECTION // -->
     <section id="process">
-      <div class="container-centered-process">
+      <div class="container-centered">
         <section class="grid-process">
           <img alt="Seller portal dashboard design" src="img/misc/dashboard-seller-portal.png">
           <span class="caption">Dashboard design for Tokoplas seller portal</span>
@@ -92,7 +88,7 @@
               <source src="img/misc/ice-cream-day.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
-            <span class="caption" style="text-align:left; margin-top:1em;">National Ice Cream Cone Day animation</span>
+            <span class="caption">National Ice Cream Cone Day animation</span>
           </div>
 
           <div class="col-5of12">
@@ -100,7 +96,7 @@
               <source src="img/misc/dog-day.mp4" type="video/mp4">
               Your browser does not support the video tag.
             </video>
-            <span class="caption" style="text-align:left; margin-top:1em;">National Dog's Day animation</span>
+            <span class="caption">National Dog's Day animation</span>
           </div>
         </section>
       </div>

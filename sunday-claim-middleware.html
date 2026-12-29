@@ -3,13 +3,11 @@
 
   <head>
     <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-123927676-1"></script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-LRFK3MKXE2"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
-      gtag('config', 'UA-123927676-1');
     </script>
 
     <meta charset="utf-8">
@@ -29,9 +27,9 @@
   <body>
     <header id="hero-banner">
       <nav>
-        <a class="menu-icon">Menu</a>
+        <button type="button" class="menu-icon" aria-expanded="false" aria-controls="primary-menu">Menu</button>
         <a class="logo-link" href="/"><img class="logo" src="img/logo.png" alt="Willy Manuel logo"></a>
-        <ul class="menu">
+        <ul id="primary-menu" class="menu">
           <li class="home-link"><a href="/">Home</a></li>
           <li><a href="/#portfolio">Portfolio</a></li>
           <li><a href="about">About</a></li>
@@ -70,15 +68,8 @@
         </section>
 
         <picture>
-            <source 
-              media="(min-width: 54em)"
-              srcset="img/sunday/cm-title-x2.jpg 2x">
-
-            <source
-              media="(max-width: 54em)"
-              srcset="img/sunday/cm-title-x1.jpg 1x">
-
-            <img src="img/sunday/cm-title-x1.jpg" srcset="img/sunday/cm-title-x2.jpg 2x" alt="Sunday banner">
+          <source media="(min-width: 54em)" srcset="img/sunday/cm-title-x2.jpg">
+          <img src="img/sunday/cm-title-x1.jpg" alt="Sunday banner">
         </picture>
       </div>
     </section>
@@ -86,13 +77,11 @@
 
     <!-- PROCESS SECTION // -->
     <section id="process">
-      <div class="container-centered-process">
+      <div class="container-centered">
         <div class="section-title">
           <h2>Design process</h2>
         </div>
-      </div>
 
-      <div class="container-centered-process">
         <section class="grid-process">
           <h3>Problem statement</h3>
           <p>Sunday's claims team assessed incoming claims, tracked their status, and assigned work across spreadsheets and separate documents. Limited visibility made it difficult to monitor claim progress and identify bottlenecks, while manual data entry and document transfers increased the risk of errors. Together, these challenges slowed down claim processing, reducing operational efficiency and potentially affecting customer satisfaction.</p>
@@ -105,15 +94,11 @@
           <p>We conducted a competitive analysis of leading claims management platforms to identify their strengths, weaknesses, and opportunities for innovation.</p>
           <img alt="Claim middleware competitive analysis" src="img/sunday/cm-competitive-analysis.jpg">
         </section>
-      </div>
 
-      <div class="container-centered-process">
         <div class="section-title">
           <h2>Solution</h2>
         </div>
-      </div>
 
-      <div class="container-centered-process">
         <section class="grid-process">
           <img alt="Claim middleware new user interface overview" src="img/sunday/cm-mockups.jpg">
           <span class="caption">Claim Middleware new user interface overview</span>
@@ -168,15 +153,11 @@
             <p>Making Jolly, Sunday's employee benefit app, the only entry point for claims. Instead, Claim Middleware supports manual claim creation to accommodate claims received through different channels. We also kept status emails as supporting communication rather than as a standalone feature.</p>
           </div>
         </section>
-      </div>
 
-      <div class="container-centered-process">
         <div class="section-title">
           <h2>Outcomes</h2>
         </div>
-      </div>
 
-      <div class="container-centered-process">
         <section class="grid-process">
           <h4>Impact</h4>
           <ul>
@@ -239,7 +220,6 @@
 
     <script src="js/jquery-1.7.1.min.js"></script>
     <script src="js/smooth-scroll.js"></script>
-    <script src="js/transition.js"></script>
     <script src="js/script.js"></script>
   </body>
 </html>

@@ -3,13 +3,11 @@
 
   <head>
     <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-123927676-1"></script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-LRFK3MKXE2"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
-      gtag('config', 'UA-123927676-1');
     </script>
     
     <meta charset="utf-8">
@@ -29,9 +27,9 @@
   <body>
     <header id="hero-banner">
       <nav>
-        <a class="menu-icon">Menu</a>
+        <button type="button" class="menu-icon" aria-expanded="false" aria-controls="primary-menu">Menu</button>
         <a class="logo-link" href="/"><img class="logo" src="img/logo.png" alt="Willy Manuel logo"></a>
-        <ul class="menu">
+        <ul id="primary-menu" class="menu">
           <li class="home-link"><a href="/">Home</a></li>
           <li><a href="#portfolio">Portfolio</a></li>
           <li><a href="about">About</a></li>
@@ -51,37 +49,52 @@
 
     <!-- PORTFOLIO SECTION // -->
     <section id="portfolio">
-      <div class="col-6of12">
-        <a href="sunday-claim-middleware">
-          <div class="thumbnail-container">
-            <img src="img/thumbnail-sunday-claim-middleware.png" alt="Thumbnail Sunday Claim Middleware">
+      <a class="portfolio-card-link" href="sunday-claim-middleware">
+        <div class="thumbnail-container card-sunday">
+          <div class="card-content">
+            <h3 class="card-title">Sunday Claim Middleware</h3>
+            <p class="card-description">Optimizing claim processing experience for a full-stack insurtech company</p>
+            <p class="card-outcome">10 to 3 min per claim, 350 to 875 claims a day</p>
+            <span class="card-cta" aria-hidden="true">Read case study &rarr;</span>
           </div>
-        </a>
-      </div>
-      
-      <div class="col-6of12">
-        <a href="tokoplas-app">
-          <div class="thumbnail-container">
-            <img src="img/thumbnail-tokoplas-app.png" alt="Thumbnail Tokoplas App">
-          </div>
-        </a>
-      </div>
-      
-      <div class="col-6of12">
-        <a href="tokoplas">
-          <div class="thumbnail-container">
-            <img src="img/thumbnail-tokoplas.png" alt="Thumbnail Tokoplas">
-          </div>
-        </a>
-      </div>
+          <img class="card-mockup" src="img/mockup-sunday-claim-middleware.png" alt="">
+        </div>
+      </a>
 
-      <div class="col-6of12">
-        <a href="design-gallery">
-          <div class="thumbnail-container">
-            <img src="img/thumbnail-design-gallery.png" alt="Thumbnail Design Gallery">
+      <a class="portfolio-card-link" href="tokoplas-app">
+        <div class="thumbnail-container card-tokoplas-app">
+          <div class="card-content">
+            <h3 class="card-title">Tokoplas App Redesign</h3>
+            <p class="card-description">Elevating the mobile purchasing experience for a leading B2B petrochemical marketplace</p>
+            <p class="card-outcome">MAU 10% to 16%, conversion 0.3% to 2.2%</p>
+            <span class="card-cta" aria-hidden="true">Read case study &rarr;</span>
           </div>
-        </a>
-      </div>
+          <img class="card-mockup" src="img/mockup-tokoplas-app.png" alt="">
+        </div>
+      </a>
+
+      <a class="portfolio-card-link" href="tokoplas">
+        <div class="thumbnail-container card-tokoplas-web">
+          <div class="card-content">
+            <h3 class="card-title">Tokoplas Web Redesign</h3>
+            <p class="card-description">Redefining the purchasing experience for a leading B2B petrochemical marketplace</p>
+            <p class="card-outcome">Conversion 0.5% to 2.6%, bounce rate 76% to 52%</p>
+            <span class="card-cta" aria-hidden="true">Read case study &rarr;</span>
+          </div>
+          <img class="card-mockup" src="img/mockup-tokoplas.png" alt="">
+        </div>
+      </a>
+
+      <a class="portfolio-card-link" href="design-gallery">
+        <div class="thumbnail-container card-design-gallery">
+          <div class="card-content">
+            <h3 class="card-title">Design Gallery</h3>
+            <p class="card-description">Collection of UI and visual design explorations, including personal projects</p>
+            <span class="card-cta" aria-hidden="true">View projects &rarr;</span>
+          </div>
+          <img class="card-mockup" src="img/mockup-design-gallery.png" alt="">
+        </div>
+      </a>
     </section>
     <!-- // PORTFOLIO SECTION -->
 

@@ -3,13 +3,11 @@
 
   <head>
     <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-123927676-1"></script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-LRFK3MKXE2"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
-      gtag('config', 'UA-123927676-1');
     </script>
 
     <meta charset="utf-8">
@@ -29,9 +27,9 @@
   <body>
     <header id="hero-banner">
       <nav>
-        <a class="menu-icon">Menu</a>
+        <button type="button" class="menu-icon" aria-expanded="false" aria-controls="primary-menu">Menu</button>
         <a class="logo-link" href="/"><img class="logo" src="img/logo.png" alt="Willy Manuel logo"></a>
-        <ul class="menu">
+        <ul id="primary-menu" class="menu">
           <li class="home-link"><a href="/">Home</a></li>
           <li><a href="/#portfolio">Portfolio</a></li>
           <li><a href="about">About</a></li>
@@ -70,15 +68,8 @@
         </section>
 
         <picture>
-            <source 
-              media="(min-width: 54em)"
-              srcset="img/tokoplas/tokoplas-title-x2.jpg 2x">
-
-            <source
-              media="(max-width: 54em)"
-              srcset="img/tokoplas/tokoplas-title-x1.jpg 1x">
-
-            <img src="img/tokoplas/tokoplas-title-x1.jpg" srcset="img/tokoplas/tokoplas-title-x2.jpg 2x" alt="Tokoplas banner">
+          <source media="(min-width: 54em)" srcset="img/tokoplas/tokoplas-title-x2.jpg">
+          <img src="img/tokoplas/tokoplas-title-x1.jpg" alt="Tokoplas banner">
         </picture>
       </div>
     </section>
@@ -86,13 +77,11 @@
 
     <!-- PROCESS SECTION // -->
     <section id="process">
-      <div class="container-centered-process">
+      <div class="container-centered">
         <div class="section-title">
           <h2>Design process</h2>
         </div>
-      </div>
 
-      <div class="container-centered-process">
         <section class="grid-process">
           <h3>Problem statement</h3>
           <p>The company's e-commerce website, initially designed by a third-party agency with a limited time and budget, suffered from numerous usability issues, particularly in the product browsing and purchasing experiences. This resulted in low sales conversion rate and high bounce rate.</p>
@@ -126,15 +115,11 @@
             <li>Create a more engaging and visually appealing landing page?</li>
           </ul>
         </section>
-      </div>
 
-      <div class="container-centered-process">
         <div class="section-title">
           <h2>Solution</h2>
         </div>
-      </div>
 
-      <div class="container-centered-process">
         <section class="grid-process">
           <h3>Landing page redesign</h3>
           <p>We optimized the content by providing various entry points for customers to easily browse plastic resins based on categories, brands, and applications. We also used a prominent full-width banner below the navigation menu to highlight promotions or new product releases. Throughout the redesign, we maintained a consistent visual style aligned with Tokoplas' brand guidelines.</p>
@@ -148,34 +133,26 @@
           <img alt="Tokoplas checkout page" src="img/tokoplas/tokoplas-website-checkout-page.jpg">
           <span class="caption">Full page mockup of the redesigned checkout page</span>
         </section>
-      </div>
 
-      <div class="container-centered-process">
         <div class="section-title">
           <h2>Mockups</h2>
         </div>
-      </div>
 
-      <div class="container-centered-process">
         <section class="grid-process">
-          <div class="col-6of12" style="margin-top:-1em;">
+          <div class="col-6of12 mockups-column">
             <h4 class="mockups-text">Product listing page</h4>
             <img class="mockups" alt="Tokoplas product listing page" src="img/tokoplas/tokoplas-plp.png">
           </div>
-          <div class="col-6of12" style="margin-top:-1em;">
+          <div class="col-6of12 mockups-column">
             <h4 class="mockups-text">Product details page</h4>
             <img class="mockups" alt="Tokoplas product details page" src="img/tokoplas/tokoplas-pdp.png">
           </div>
         </section>
-      </div>
 
-      <div class="container-centered-process">
         <div class="section-title">
           <h2>Outcomes</h2>
         </div>
-      </div>
 
-      <div class="container-centered-process">
         <section class="grid-process">
           <h4>Impact</h4>
           <ul>
@@ -237,7 +214,6 @@
 
     <script src="js/jquery-1.7.1.min.js"></script>
     <script src="js/smooth-scroll.js"></script>
-    <script src="js/transition.js"></script>
     <script src="js/script.js"></script>
   </body>
 </html>

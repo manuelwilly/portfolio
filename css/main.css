@@ -119,25 +119,21 @@ nav .home-link {
 }
 
 /*the logo link in nav bar*/
-nav .logo-link, .logo-text {
+nav .logo-link {
   float: left;
   margin-left: 0;
 }
 
-nav .logo-text {
-  font-family: 'Plus Jakarta Sans Medium', sans-serif;
-  font-size: 1.4em;
-  letter-spacing: 0.02em;
-}
-
 /*remove underline from logo link*/
-nav .logo-link:hover, .logo-text:hover {
+nav .logo-link:hover {
   border: none;
 }
 
 /*the hamburger menu button*/
 .menu-icon {
   float: right;
+  background: transparent;
+  font-family: inherit;
   color: #fff;
   border: 1px solid #fff;
   padding: 0.6em;
@@ -151,6 +147,11 @@ nav .logo-link:hover, .logo-text:hover {
 .menu-icon:focus {
   color: #fff;
   border: 1px solid #fff;
+}
+
+.menu-icon:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
 }
 
 /*the logo in the nav bar*/
@@ -167,11 +168,7 @@ nav img.logo:focus {
   opacity: 0.8;
 }
 
-/*hidden/not-hidden classes*/
-.hidden {
-  display: none;
-}
-
+/*added by script.js when the mobile menu is open*/
 .not-hidden {
   display: block;
 }
@@ -179,69 +176,6 @@ nav img.logo:focus {
 /*=========================
     INTERACTIVE ELEMENTS
 ===========================*/
-
-a.button-default,
-a.button-default-header,
-a.button-default-full-width,
-a.button-default-full-width-header {
-  display: inline-block;
-  color: #0399bc;
-  border: solid 2px;
-  border-color: #0399bc;
-  letter-spacing: 0.1em;
-  text-decoration: none;
-  text-transform: uppercase;
-  font-family: 'Plus Jakarta Sans Medium', sans-serif;
-  padding: 0.8em 1em;
-  margin-top: 1.6em;
-  font-size: 0.8em;
-  font-weight: 600;
-  text-align: center;
-  -webkit-transition: all 0.3s;
-  -moz-transition: all 0.3s;
-  transition: all 0.3s;
-}
-
-a.button-default-header {
-  display: inline-block;
-  border-width: 3px;
-  color: white;
-  background: #0399bc;
-  border-color: #0399bc;
-  margin-top: 0.6em;
-}
-
-a.button-default-full-width {
-  width: 100%;
-  padding-left: 0;
-  padding-right: 0;
-  display: block;
-}
-
-a.button-default-full-width-header {
-  border-width: 3px;
-  display: block;
-  color: white;
-  background: #0399bc;
-  border-color: #0399bc;
-  margin-top: 0.6em;
-}
-
-a.button-default:hover,
-a.button-default-full-width:hover {
-  background: #0399bc;
-  color: #fff;
-}
-
-a.button-default-header:hover,
-a.button-default-header:active,
-a.button-default-header:focus,
-a.button-default-full-width-header:hover,
-a.button-default-full-width-header:active,
-a.button-default-full-width-header:focus {
-  background: #057f93;
-  border-color: #057f93;
-}
 
 a.link-default {
   font-family: 'Plus Jakarta Sans Regular', sans-serif;
@@ -267,111 +201,6 @@ a.link-alternative {
 a.link-alternative:hover {
   text-decoration: none;
   color: #fff;
-}
-
-/*
-  CONTACT
-*/
-
-#contact {
-  height: auto;
-  width: 80%;
-  margin-top: 6em;
-  margin-left: auto;
-  margin-right: auto;
-  position: relative;
-  border-top: 1px solid #999;
-}
-
-#contact h3 {
-  font-size: 1.8em;
-  font-family: 'Plus Jakarta Sans Medium', sans-serif;
-  font-style: normal;
-  letter-spacing: 0.1em;
-  margin-top: 4em;
-}
-
-.exp-info {
-  padding-top: 0;
-  padding-left: 1.5em;
-  width: 85%;
-}
-
-.exp-title {
-  font-weight: 700;
-}
-
-.exp-company {
-  font-weight: 400;
-  margin-top: -1em;
-}
-
-.contact-info {
-  margin-top: -1em;
-  padding-left: 1.5em;
-  width: 85%;
-}
-
-.contact-info ul {
-  list-style-type: none;
-  padding: 0;
-  margin: 0;
-}
-
-.contact-info li {
-  font-family: 'Plus Jakarta Sans Regular', sans-serif;
-  font-size: 1.1em;
-  margin-top: 1em;
-  padding-bottom: 0.5em;
-
-  /*vertically align text with icons*/
-  display: flex;
-  align-items: center;
-}
-
-.contact-info img {
-  height: 30px;
-  width: 30px;
-  margin-right: 1em;
-}
-
-label {
-  display: block;
-  font-family: 'Plus Jakarta Sans Regular', sans-serif;
-  font-size: 0.8em;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  margin-bottom: 0.8em;
-}
-
-input[type="text"],
-textarea,
-select,
-select option {
-  display: block;
-  font-family: 'Plus Jakarta Sans Regular', sans-serif;
-  font-weight: 300;
-  margin-bottom: 2em;
-  margin-top: 0.7em;
-  border: solid 2px #0399bc;
-  width: 100%;
-  resize: none;
-  font-size: 1em;
-  padding: 0.6em;
-}
-
-.input-text-default, .input-textarea-default {
-  font-family: 'Plus Jakarta Sans Regular', sans-serif;
-  font-size: 1em;
-  padding: 0.9em;
-}
-
-.input-text-default:focus, .input-textarea-default:focus {
-  color: #333;
-  border: 0.1em;
-  border-bottom: 0.2em;
-  border-style: solid;
-  outline: none;
 }
 
 /*========================
@@ -464,18 +293,13 @@ select option {
 }
 
 /*
-  SCROLL DOWN & BACK TO TOP BUTTON
+  BACK TO TOP BUTTON
 */
-
-.button-scroll-down {
-  margin-top: 0;
-}
 
 .button-back-to-top {
   margin-top: 6em;
 }
 
-a.button-scroll-down,
 a.button-back-to-top {
   display: inline-block;
   position: relative;
@@ -485,27 +309,9 @@ a.button-back-to-top {
   transition: all 0.3s;
 }
 
-a.button-scroll-down img,
 a.button-back-to-top img {
   border: none;
-  -webkit-transition: all 0.3s;
-  -moz-transition: all 0.3s;
-  transition: all 0.3s;
-}
-
-a.button-scroll-down img {
-  margin-top: -0.7em;
-}
-
-a.button-back-to-top img {
   margin-bottom: -0.7em;
-}
-
-a.button-scroll-down p,
-a.button-back-to-top p {
-  color: #fff;
-  font-size: 0.9em;
-  text-transform: uppercase;
   -webkit-transition: all 0.3s;
   -moz-transition: all 0.3s;
   transition: all 0.3s;
@@ -513,12 +319,11 @@ a.button-back-to-top p {
 
 a.button-back-to-top p {
   color: #333;
-}
-
-a.button-scroll-down:hover,
-a.button-scroll-down:active,
-a.button-scroll-down:focus {
-  top: 0.3em;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  transition: all 0.3s;
 }
 
 a.button-back-to-top:hover,
@@ -527,9 +332,6 @@ a.button-back-to-top:focus {
   top: -0.3em;
 }
 
-a.button-scroll-down:hover img,
-a.button-scroll-down:active img,
-a.button-scroll-down:focus img, 
 a.button-back-to-top:hover img,
 a.button-back-to-top:active img,
 a.button-back-to-top:focus img {
@@ -583,13 +385,36 @@ a.button-back-to-top:focus img {
   padding-top: 32px;
 }
 
-.about-text img {
-  width: 100%;
-  margin-top: 1em;
+/*icon on the left, heading and paragraph stacked on the right*/
+.philosophy-item {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  column-gap: 24px;
+  margin-top: 1.5em;
 }
 
-.about-text p.about-paragraph,
-.about-text p.about-link {
+.philosophy-item img {
+  width: 100%;
+  grid-row: span 2;
+}
+
+.philosophy-item h3 {
+  font-size: 1.2em;
+  margin: 0;
+}
+
+.philosophy-item p {
+  margin: 0.4em 0 0;
+}
+
+@media (max-width: 576px) {
+  .philosophy-item {
+    grid-template-columns: 32px 1fr;
+    column-gap: 14px;
+  }
+}
+
+.about-text p.about-paragraph {
   margin-top: 0;
 }
 
@@ -600,29 +425,134 @@ a.button-back-to-top:focus img {
 #portfolio {
   height: auto;
   max-width: 1200px;
-  margin-top: 3em;
+  margin-top: 5em;
   margin-left: auto;
   margin-right: auto;
+  padding-left: 1em;
+  padding-right: 1em;
   position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 2em;
+}
+
+#portfolio::after {
+  content: none;
+}
+
+.portfolio-card-link {
+  display: flex;
+  border-radius: 8px;
+}
+
+.portfolio-card-link:focus-visible {
+  outline: 3px solid #161616;
+  outline-offset: 4px;
 }
 
 .thumbnail-container {
-  margin-top: 2em;
-  display: block;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 8px;
+  overflow: hidden;
   -webkit-transition: all 0.3s;
   -moz-transition: all 0.3s;
   transition: all 0.3s;
 }
 
-.thumbnail-container img {
-  width: 100%;
-  height: auto;
-  z-index: 1;
-  border-radius: 8px;
+.card-sunday {
+  background: radial-gradient(100% 100% at 50% 0%, #feb29d, #fc7e5c);
+  color: #111111;
 }
 
-/*scale project image when hover on project thumbnail*/
-.thumbnail-container:hover {
+.card-tokoplas-app {
+  background: radial-gradient(85% 70% at 50% 10%, #a1e6d7 46%, #7bb2a7);
+  color: #111111;
+}
+
+.card-tokoplas-web {
+  background: radial-gradient(85% 70% at 50% 10%, #e1edf0 46%, #b1babd);
+  color: #111111;
+}
+
+.card-design-gallery {
+  background: radial-gradient(85% 70% at 50% 10%, #8a66ff 46%, #6e52cc);
+  color: #ffffff;
+}
+
+.card-content {
+  padding: 7.5% 7.5% 4%;
+}
+
+.card-title {
+  margin: 0 0 0.45em;
+  font-size: 2em;
+  font-weight: 600;
+  line-height: 1.2;
+  color: inherit;
+}
+
+.card-description {
+  margin: 0 0 0.75em;
+  font-size: 1.125em;
+  font-weight: 400;
+  line-height: 1.45;
+  color: inherit;
+}
+
+.card-outcome {
+  margin: 0 0 0.85em;
+  font-family: 'Plus Jakarta Sans Medium', sans-serif;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.4;
+  color: inherit;
+}
+
+.card-cta {
+  display: inline-block;
+  font-family: 'Plus Jakarta Sans Regular', sans-serif;
+  font-size: 1.125em;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.thumbnail-container img.card-mockup {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1200 / 820;
+  object-fit: contain;
+  object-position: bottom center;
+}
+
+@media (max-width: 768px) {
+  #portfolio {
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+  }
+
+  .card-title {
+    font-size: 1.45em;
+  }
+
+  .card-description,
+  .card-cta {
+    font-size: 0.98em;
+  }
+
+  .card-outcome {
+    font-family: 'Plus Jakarta Sans Regular', sans-serif;
+    font-size: 0.88em;
+  }
+}
+
+/*scale project image when hover or focus on project thumbnail*/
+.portfolio-card-link:hover .thumbnail-container,
+.portfolio-card-link:focus-visible .thumbnail-container {
   -webkit-transform: scale(0.99);
   -moz-transform: scale(0.99);
   transform: scale(0.99);
@@ -672,8 +602,7 @@ a.button-back-to-top:focus img {
         CONTAINERS
 ========================*/
 
-.container-centered,
-.container-centered-process {
+.container-centered {
   max-width: 1200px;
   margin: 0 auto;
   padding-left: 1em;
@@ -684,80 +613,15 @@ a.button-back-to-top:focus img {
   text-align: center;
 }
 
-.feature-item {
-  clear: both;
-  padding-top: 3em;
-  border-top: 1px solid #999;
-}
-
-.odd div.feature-info {
-  float: right;
-}
-
-.odd div.feature-video {
-  float: left;
-  text-align: center;
-}
-
-.even div.feature-info {
-  float: left;
-}
-
-.even div.feature-video {
-  float: right;
-  text-align: center;
-}
-
 video { 
    width: 100%;
    max-width: 480px;
    height: auto;
 }
 
-.video-container {
-  position: relative;
-  padding-bottom: 56.25%;
-  margin-top: 2em;
-  margin-bottom: 2em;
-  height: 0;
-  overflow: hidden;
-}
-
-.video-container iframe,
-.video-container object {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-}
-
-.appvideo video {
-  max-width: 320px;
-  margin-bottom: 3em;
-  border-left: 1px solid #e4e4e4;
-  border-right: 1px solid #e4e4e4;
-}
-
 /*==========================
       PROJECT DETAILS
 ==========================*/
-
-/*tags*/
-span.tags {
-  font-family: 'Plus Jakarta Sans Regular', sans-serif;
-  font-size: 1.4em;
-  line-height: 1.4;
-  color: #666;
-  display: block;
-  margin-top: -0.3em;
-  margin-bottom: 1.5em;
-}
-
-/*links inside the tags*/
-span.tags a {
-  text-transform: uppercase;
-}
 
 /*image captions*/
 span.caption {
@@ -767,6 +631,11 @@ span.caption {
   text-align: center;
   display: block;
   color: #999;
+}
+
+video + span.caption {
+  margin-top: 1em;
+  text-align: left;
 }
 
 span.caption-left {
@@ -884,6 +753,10 @@ a.back-to-previous {
   margin-bottom: 0;
 }
 
+.grid-process .mockups-column {
+  margin-top: -1em;
+}
+
 .grid-process h4.mockups-text {
   margin-bottom: 0.5em;
   text-align: center;
@@ -920,48 +793,6 @@ a.back-to-previous {
 
 .grid-process img.mockups {
   box-shadow: 0 6px 6px 0 rgba(0,0,0,0.12), 0 10px 20px 0 rgba(0,0,0,0.1);
-}
-
-.grid-process iframe {
-  width: 100%;
-  border: 0;
-}
-
-.grid-process .button-default {
-  margin-top: 0;
-}
-
-/*
-  CITATION PAGE GRID
-*/
-
-.grid-citation-page .col-title {
-  width: 100%;
-  margin-top: 3em;
-}
-
-.grid-citation-page .col-title h1 {
-  font-size: 1.6em;
-  letter-spacing: 0.12em;
-  color: #333;
-}
-
-.grid-citation-page .col-main h2 {
-  text-transform: uppercase;
-  font-size: 1.25em;
-}
-
-.grid-citation-page .col-main h3 {
-  font-size: 1.1em;
-  margin-top: 1.6em;
-}
-
-.grid-citation-page .col-main p {
-  margin-top: -0.6em;
-}
-
-.grid-citation-page .col-main article {
-  margin-bottom: 3em;
 }
 
 /*========================
@@ -1035,18 +866,10 @@ footer .container-footer-copyright {
   }
 
   nav img.logo {
-    float: left;
     margin-top: 0;
     margin-left: 1.5em;
     height: 2.4em;
     width: auto;
-  }
-
-  nav .logo-text {
-    float: left;
-    font-size: 1em;
-    margin-top: 0.4em;
-    margin-left: 1em;
   }
 
   nav {
@@ -1076,6 +899,11 @@ footer .container-footer-copyright {
     padding: 1em;
     width: 100%;
     display: inline-block;
+  }
+
+  /*keeps the open menu clear of the profile photo on the About page*/
+  .menu-spacer {
+    margin-bottom: 8.5em;
   }
 
   nav a:hover,

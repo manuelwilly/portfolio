@@ -3,13 +3,11 @@
 
   <head>
     <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-123927676-1"></script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-LRFK3MKXE2"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
-      gtag('config', 'UA-123927676-1');
     </script>
 
     <meta charset="utf-8">
@@ -30,9 +28,9 @@
   <body>
     <header id="hero-banner">
       <nav>
-        <a class="menu-icon">Menu</a>
+        <button type="button" class="menu-icon" aria-expanded="false" aria-controls="primary-menu">Menu</button>
         <a class="logo-link" href="/"><img class="logo" src="img/logo.png" alt="Willy Manuel logo"></a>
-        <ul class="menu">
+        <ul id="primary-menu" class="menu">
           <li class="home-link"><a href="/">Home</a></li>
           <li><a href="/#portfolio">Portfolio</a></li>
           <li><a href="about">About</a></li>
@@ -71,15 +69,8 @@
   			</section>
 
         <picture>
-            <source 
-              media="(min-width: 54em)"
-              srcset="img/tokoplas-app/tokoplas-app-title-x2.jpg 2x">
-
-            <source
-              media="(max-width: 54em)"
-              srcset="img/tokoplas-app/tokoplas-app-title-x1.jpg 1x">
-
-            <img src="img/tokoplas-app/tokoplas-app-title-x1.jpg" srcset="img/tokoplas-app/tokoplas-app-title-x2.jpg 2x" alt="Tokoplas App banner">
+          <source media="(min-width: 54em)" srcset="img/tokoplas-app/tokoplas-app-title-x2.jpg">
+          <img src="img/tokoplas-app/tokoplas-app-title-x1.jpg" alt="Tokoplas App banner">
         </picture>
   		</div>
 		</section>
@@ -87,13 +78,11 @@
 
   	<!-- PROCESS SECTION // -->
   	<section id="process">
-  		<div class="container-centered-process">
+  		<div class="container-centered">
   			<div class="section-title">
   				<h2>Design process</h2>
   			</div>
-  		</div>
 
-  		<div class="container-centered-process">
   			<section class="grid-process">
           <h3>Problem statement</h3>
           <p>Tokoplas has redesigned its website. However, the core features on the mobile app (browsing, checkout, and order tracking) remain less intuitive compared to the website version. This has led to a low number of MAU as customers are not fully benefiting from the app's features.</p>
@@ -133,15 +122,11 @@
             <li>Reward loyal customers so that they feel appreciated?</li>
           </ul>
   			</section>
-  		</div>
 
-      <div class="container-centered-process">
         <div class="section-title">
           <h2>Solution</h2>
         </div>
-      </div>
 
-      <div class="container-centered-process">
         <section class="grid-process">
           <h3>Breaking up the checkout process</h3>
           <p>The checkout process is now streamlined into 3 steps to minimize scrolling and simplify user actions, reducing information overload as a result.</p>
@@ -162,15 +147,11 @@
           <p>Tokoplas offers a loyalty program with five tiers: Regular, Bronze, Silver, Gold, and Platinum. Each tier provides unique benefits such as discounts, free shipping, and exclusive vouchers. Users earn Tokoplas Coins by making transactions on the platform. These coins can be redeemed for rewards in the Rewards Store. The Coins Activities page allows users to track their active coins, check their value in IDR, view expiring coins, and review their transaction history.</p>
           <img alt="Tokoplas loyalty program screens" src="img/tokoplas-app/tokoplas-app-loyalty-program.png">
         </section>
-      </div>
 
-      <div class="container-centered-process">
         <div class="section-title">
           <h2>Outcomes</h2>
         </div>
-      </div>
 
-      <div class="container-centered-process">
         <section class="grid-process">
           <h4>Impact</h4>
           <ul>

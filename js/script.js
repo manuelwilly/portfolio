@@ -1,21 +1,26 @@
 $(document).ready(function(){
 	// toggle the nav
 	$('.menu-icon').click( function() { 
-		$('.menu').toggleClass('not-hidden');
+		var $menu = $('.menu');
+		var isOpen = $menu.toggleClass('not-hidden').hasClass('not-hidden');
+		$(this).attr('aria-expanded', isOpen ? 'true' : 'false');
 	});
 
-	// if you click the comment link in the blog
-	$('.comment-button').click( function() { 
-		$(this).siblings('.comment-form').slideToggle();
+	// close mobile nav on link click
+	$('.menu a').click( function() {
+		if ($('.menu').hasClass('not-hidden')) {
+			$('.menu').removeClass('not-hidden');
+			$('.menu-icon').attr('aria-expanded', 'false');
+		}
 	});
 
-	// if you click the cancel button in blog comment form
-	$('.comment-form').find('.button-reset').click( function() { 
-		$(this).parents('.comment-form').slideUp();
-	});
-
-	// if you click the submit button in blog comment form
-	$('.comment-form').find('.button-default').click( function() { 
-		$(this).parents('.comment-form').slideUp();
+	// close mobile nav on Escape
+	$(document).keydown( function(e) {
+		if (e.key === 'Escape' || e.keyCode === 27) {
+			if ($('.menu').hasClass('not-hidden')) {
+				$('.menu').removeClass('not-hidden');
+				$('.menu-icon').attr('aria-expanded', 'false').focus();
+			}
+		}
 	});
 });
